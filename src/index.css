@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-cream: #FFFBF7;
+  --color-blush: #FFF0EE;
+  --color-parchment: #F7EFE7;
+  --color-rose-ink: #D9385A;
+  --color-rose-deep: #B52645;
+  --color-espresso: #2B1B1E;
+  --color-cocoa: #7A5C61;
+  --color-gold: #C88A3B;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: contain;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.kraft-surface {
+  background-color: #E3BA8F;
+  background-image:
+    radial-gradient(rgba(130, 82, 38, 0.08) 1px, transparent 0),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(168, 108, 54, 0.14) 100%);
+  background-size: 14px 14px, 100% 100%;
+}
+
+.parchment-surface {
+  background-color: #FCF7F0;
+  background-image:
+    radial-gradient(rgba(160, 120, 86, 0.06) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(244, 232, 217, 0.45) 100%);
+  background-size: 18px 18px, 100% 100%;
+}
+
+@keyframes eq-bar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: eq-bar 0.9s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-eq-2 {
+  animation: eq-bar 0.65s ease-in-out 0.15s infinite;
+  transform-origin: bottom;
+}
+
+.animate-eq-3 {
+  animation: eq-bar 0.8s ease-in-out 0.3s infinite;
+  transform-origin: bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-eq-1,
+  .animate-eq-2,
+  .animate-eq-3 {
+    animation: none;
+  }
+}

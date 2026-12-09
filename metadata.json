@@ -1,0 +1,6 @@
+{
+  "name": "Maafi Nama — For Rabiya",
+  "description": "A romantic interactive apology experience from Gulraiz Ahmed to Rabiya Kashif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
