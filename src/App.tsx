@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, Heart } from 'lucide-react';
-import { COUPLE_CONFIG } from './config/music';
 import { useBackgroundMusic } from './hooks/useBackgroundMusic';
 import { EnvelopeStage } from './components/EnvelopeStage';
 import { AngerLevel, MoodCheckStage } from './components/MoodCheckStage';
@@ -61,14 +60,14 @@ export default function App() {
         <aside className="hidden lg:col-span-5 lg:flex lg:flex-col lg:gap-6">
           <div>
             <p className="text-xs font-medium tracking-wide text-[#7A5C61]">
-              {COUPLE_CONFIG.senderFullName} · {COUPLE_CONFIG.recipientFullName}
+              Interactive Apology · Romantic Demo
             </p>
             <h1 className="mt-2 font-display text-4xl font-semibold leading-tight tracking-tight text-[#2B1B1E]">
               Ek chhota sa manao surprise
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-[#7A5C61]">
-              Jab gussa zyada ho aur words kam pad jayein, tab ye pyara sa safar sirf{' '}
-              {COUPLE_CONFIG.recipientShortName} ke liye.
+              Jab gussa zyada ho aur words kam pad jayein, tab ye pyara sa safar sirf
+              unke liye.
             </p>
           </div>
 
@@ -125,9 +124,9 @@ export default function App() {
                 )}
 
                 <div className="flex items-center gap-1.5 text-xs font-medium text-[#7A5C61]">
-                  <span>{COUPLE_CONFIG.senderShortName}</span>
+                  <span>Dil Se</span>
                   <Heart className="h-3 w-3 fill-[#D9385A] text-[#D9385A]" />
-                  <span>{COUPLE_CONFIG.recipientShortName}</span>
+                  <span>Aapke Liye</span>
                 </div>
 
                 <span className="w-9 text-right text-[11px] font-medium tabular-nums text-[#7A5C61]">
@@ -148,9 +147,9 @@ export default function App() {
           ) : (
             <header className="flex h-9 items-center justify-center">
               <div className="flex items-center gap-1.5 text-xs font-medium text-[#7A5C61]">
-                <span>{COUPLE_CONFIG.senderShortName}</span>
+                <span>Dil Se</span>
                 <Heart className="h-3 w-3 fill-[#D9385A] text-[#D9385A]" />
-                <span>{COUPLE_CONFIG.recipientShortName}</span>
+                <span>Aapke Liye</span>
               </div>
             </header>
           )}

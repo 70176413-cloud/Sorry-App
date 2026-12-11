@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowRight, Heart } from 'lucide-react';
-import { COUPLE_CONFIG } from '../config/music';
 
 interface EnvelopeStageProps {
   onSealBreak: () => void;
@@ -80,13 +79,13 @@ export function EnvelopeStage({ onSealBreak, onContinue }: EnvelopeStageProps) {
               className="my-auto flex flex-col items-center text-center"
             >
               <p className="text-xs font-medium tracking-wide text-[#7A5C61]">
-                {COUPLE_CONFIG.recipientFullName} ke liye
+                Sirf aapke liye
               </p>
               <h1 className="mt-1.5 font-display text-3xl font-semibold tracking-tight text-[#2B1B1E] sm:text-4xl">
                 Kuch aaya hai
               </h1>
               <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#7A5C61]">
-                {COUPLE_CONFIG.senderShortName} ne pyaar se bheja hai. Seal todo aur dekho.
+                Kisi ne pyaar se bheja hai. Seal todo aur dekho.
               </p>
 
               {/* Animated Floating Kraft Envelope */}
@@ -141,7 +140,7 @@ export function EnvelopeStage({ onSealBreak, onContinue }: EnvelopeStageProps) {
                   >
                     <Heart className="h-5 w-5 fill-[#D9385A] text-[#D9385A]" />
                     <p className="mt-1.5 font-display text-xs font-medium text-[#2B1B1E]">
-                      {COUPLE_CONFIG.senderShortName} ki taraf se...
+                      Dil ki taraf se...
                     </p>
                   </motion.div>
 
@@ -279,7 +278,7 @@ export function EnvelopeStage({ onSealBreak, onContinue }: EnvelopeStageProps) {
                   transition={{ delay: 0.18, duration: 0.4 }}
                   className="mt-4 text-xs font-semibold tracking-wide text-[#D9385A]"
                 >
-                  {COUPLE_CONFIG.recipientFullName} ke liye
+                  Sirf aapke liye
                 </motion.p>
 
                 <motion.h2
@@ -288,7 +287,7 @@ export function EnvelopeStage({ onSealBreak, onContinue }: EnvelopeStageProps) {
                   transition={{ delay: 0.28, duration: 0.45 }}
                   className="mt-2 font-display text-2xl font-semibold leading-snug text-[#2B1B1E] sm:text-[26px]"
                 >
-                  Ye aapke {COUPLE_CONFIG.senderShortName} ne aapke liye banaya hai
+                  Ye khaas taur par aapke liye banaya hai
                 </motion.h2>
 
                 <motion.p
@@ -306,7 +305,7 @@ export function EnvelopeStage({ onSealBreak, onContinue }: EnvelopeStageProps) {
                   transition={{ delay: 0.55, duration: 0.4 }}
                   className="mt-5 font-display text-sm font-medium italic text-[#7A5C61]"
                 >
-                  — Aapka {COUPLE_CONFIG.senderFullName}
+                  — Aapka Apna
                 </motion.p>
               </div>
             </div>

@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Heart } from 'lucide-react';
-import { COUPLE_CONFIG } from '../config/music';
 import { CharacterAvatar } from './Illustrations';
 
 interface ForgiveQuestionStageProps {
@@ -9,7 +8,7 @@ interface ForgiveQuestionStageProps {
 }
 
 const PLEADING_LINES = [
-  `${COUPLE_CONFIG.senderShortName} ko jawab ka intezaar hai 🥺`,
+  'Jawab ka intezaar hai 🥺',
   'Arey pakka? Ek baar phir soch lo 🥺',
   'Double Dairy Milk aur extra golgappe pakke! 🍫',
   'Itna bhi kya gussa, please maan jao na 💕',

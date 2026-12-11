@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { motion } from 'motion/react';
 import { ChevronRight } from 'lucide-react';
 import { CharacterAvatar } from './Illustrations';
-import { COUPLE_CONFIG } from '../config/music';
 
 export type AngerLevel = 'very' | 'little' | 'acting';
 
@@ -56,7 +55,7 @@ export function MoodCheckStage({ onSelectMood }: MoodCheckStageProps) {
     <div className="flex flex-1 flex-col justify-between gap-5 py-2">
       <div className="text-center">
         <p className="text-xs font-medium text-[#7A5C61]">
-          {COUPLE_CONFIG.senderShortName} puch raha hai
+          Pyaar se puch rahe hain
         </p>
         <h2 className="mt-1 font-display text-2xl font-semibold tracking-tight text-[#2B1B1E] sm:text-3xl">
           Sach batao, kitna gussa ho?

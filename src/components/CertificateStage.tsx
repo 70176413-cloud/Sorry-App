@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Check, Heart, RotateCcw, Send } from 'lucide-react';
-import { COUPLE_CONFIG } from '../config/music';
 import { CharacterAvatar } from './Illustrations';
 import { ReplySheet } from './ReplySheet';
 
@@ -70,7 +69,7 @@ export function CertificateStage({ onReplay }: CertificateStageProps) {
         </p>
 
         <h2 className="mt-2 font-display text-2xl font-semibold leading-snug text-[#2B1B1E]">
-          {COUPLE_CONFIG.senderFullName} ko maaf kiya gaya
+          Aapko maaf kiya gaya
         </h2>
 
         <p className="mt-2.5 text-sm leading-relaxed text-[#594146]">
@@ -81,7 +80,7 @@ export function CertificateStage({ onReplay }: CertificateStageProps) {
           <div>
             <p className="text-xs text-[#7A5C61]">Signed with love</p>
             <p className="mt-0.5 font-display text-base font-semibold text-[#2B1B1E]">
-              — {COUPLE_CONFIG.recipientFullName}
+              — Dil Se ❤️
             </p>
           </div>
 

@@ -1,6 +1,5 @@
 import { motion } from 'motion/react';
 import { ArrowRight, Heart } from 'lucide-react';
-import { COUPLE_CONFIG } from '../config/music';
 
 interface LoveNoteStageProps {
   onNext: () => void;
@@ -25,18 +24,18 @@ export function LoveNoteStage({ onNext }: LoveNoteStageProps) {
       >
         <div className="mb-4 flex items-center justify-between">
           <span className="text-xs font-medium text-[#7A5C61]">
-            For {COUPLE_CONFIG.recipientFullName}
+            Sirf aapke liye
           </span>
           <Heart className="h-4 w-4 fill-[#D9385A] text-[#D9385A]" />
         </div>
 
         <blockquote className="font-display text-lg leading-relaxed text-[#2B1B1E] sm:text-xl">
-          “Galti meri thi, maan liya. Tumhare bina har pal adhoora lagta hai,{' '}
-          {COUPLE_CONFIG.recipientShortName}. Ab gussa chhodo aur ek pyari si smile do na 🥹”
+          “Galti meri thi, maan liya. Tumhare bina har pal adhoora lagta hai. Ab gussa chhodo aur
+          ek pyari si smile do na 🥹”
         </blockquote>
 
         <p className="mt-6 text-right text-sm font-semibold text-[#7A5C61]">
-          — {COUPLE_CONFIG.senderFullName}
+          — Dil Se ❤️
         </p>
       </motion.div>
 

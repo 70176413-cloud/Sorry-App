@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Check, Copy, MessageCircle, X } from 'lucide-react';
-import { COUPLE_CONFIG } from '../config/music';
 
 interface ReplySheetProps {
   isOpen: boolean;
@@ -52,7 +51,7 @@ export function ReplySheet({ isOpen, onClose }: ReplySheetProps) {
         <div className="flex items-center justify-between gap-3">
           <div>
             <h3 id="reply-sheet-title" className="font-display text-xl font-semibold text-[#2B1B1E]">
-              {COUPLE_CONFIG.senderShortName} ko reply bhejo
+              Pyara sa reply bhejo
             </h3>
             <p className="text-xs text-[#7A5C61]">Ek sweet message choose karo ya khud likho</p>
           </div>

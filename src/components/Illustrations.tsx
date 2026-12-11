@@ -16,7 +16,7 @@ interface CharacterAvatarProps {
 export function CharacterAvatar({ mood, className = 'w-28 h-28' }: CharacterAvatarProps) {
   if (mood === 'pleading') {
     return (
-      <svg viewBox="0 0 160 160" className={className} role="img" aria-label="Gulraiz pleading sweetly">
+      <svg viewBox="0 0 160 160" className={className} role="img" aria-label="Partner pleading sweetly">
         <defs>
           <radialGradient id="pleadBg" cx="50%" cy="45%" r="55%">
             <stop offset="0%" stopColor="#FFF0EE" />
@@ -63,7 +63,7 @@ export function CharacterAvatar({ mood, className = 'w-28 h-28' }: CharacterAvat
   }
 
   return (
-    <svg viewBox="0 0 160 160" className={className} role="img" aria-label={`Rabiya feeling ${mood}`}>
+    <svg viewBox="0 0 160 160" className={className} role="img" aria-label={`Cute character feeling ${mood}`}>
       <defs>
         <radialGradient id="girlBg" cx="50%" cy="45%" r="55%">
           <stop offset="0%" stopColor="#FFF3EE" />

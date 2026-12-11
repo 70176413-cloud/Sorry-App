@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
-import { COUPLE_CONFIG } from '../config/music';
 import { CharacterAvatar, CharacterMood, GiftBoxGraphic, GiftRevealGraphic, GiftType } from './Illustrations';
 
 interface ManaoMissionStageProps {
@@ -90,7 +89,7 @@ export function ManaoMissionStage({
             Manao mission
           </h2>
           <p className="mt-1 text-xs text-[#7A5C61]">
-            {COUPLE_CONFIG.senderShortName} ne manane ke liye ye bheja hai. Ek ek kholo.
+            Aapko manane ke liye ye bheja hai. Ek ek kholo.
           </p>
         </div>
 
